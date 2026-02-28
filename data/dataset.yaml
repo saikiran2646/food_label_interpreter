@@ -1,0 +1,6 @@
+path: D:\Minor-Project\data
+train: images/train
+val: images/val
+names:
+  0: nutrition_panel
+  1: ingredients_panel

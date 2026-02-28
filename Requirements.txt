@@ -1,0 +1,15 @@
+# --- Core app ---
+streamlit>=1.37
+requests>=2.32
+
+# --- CV / inference ---
+ultralytics>=8.3
+opencv-python>=4.10
+numpy>=1.26
+
+# --- OCR (Tesseract via pytesseract) ---
+pillow>=10.4
+pytesseract>=0.3.13
+
+# --- optional: if you plan to call Ollama over HTTP only, requests is enough ---
+# openai>=1.51.0  # only if you switch to OpenAI API
